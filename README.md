@@ -4,6 +4,11 @@
 [![License](https://img.shields.io/badge/license-See%20LICENSE-blue)](LICENSE)
 [![Contributing](https://img.shields.io/badge/contributing-welcome-green)](CONTRIBUTING.md)
 
+## Links
+
+- 블로그 「오늘의 온도」 (지금 화제가 된 뉴스를 차분하게 정리합니다): https://blog.jclee.me
+- 이력서: https://resume.jclee.me
+
 ## 한국어 요약 (Korean Summary)
 
 이 저장소는 현재 문서 파일(`README.md`, `CONTRIBUTING.md`, `LICENSE`)로만 구성된 초기 단계의 저장소입니다. 소스 코드, 빌드 스크립트, 배포 산출물은 아직 포함되어 있지 않으며, 향후 애플리케이션, CLI 도구, 라이브러리 또는 서비스의 기반 문서 골격으로 사용됩니다. 이 README는 운영자가 저장소 목적, 진입점, 기여 절차, 다음 단계 작업을 빠르게 파악할 수 있도록 한국어 우선 운영 랜딩 페이지 형태로 작성되었습니다.
